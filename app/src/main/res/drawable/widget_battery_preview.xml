@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="76dp"
+    android:height="28dp"
+    android:viewportWidth="76"
+    android:viewportHeight="28">
+    <!-- Track capsule -->
+    <path
+        android:fillColor="@color/progress_track"
+        android:pathData="M8,1 L60,1 A7,7 0 0,1 67,8 L67,20 A7,7 0 0,1 60,27 L8,27 A7,7 0 0,1 1,20 L1,8 A7,7 0 0,1 8,1 Z"
+        android:strokeColor="@color/border_subtle"
+        android:strokeWidth="1.2" />
+    <!-- Sample 38% fill -->
+    <path
+        android:fillColor="@color/accent"
+        android:pathData="M8,1.5 L26,1.5 L26,26.5 L8,26.5 A6.5,6.5 0 0,1 1.5,20 L1.5,8 A6.5,6.5 0 0,1 8,1.5 Z" />
+    <!-- Terminal cap -->
+    <path
+        android:fillColor="@color/progress_track"
+        android:pathData="M71.5,8 L72,8 A1.8,1.8 0 0,1 73.8,9.8 L73.8,18.2 A1.8,1.8 0 0,1 72,20 L71.5,20 A1.8,1.8 0 0,1 69.7,18.2 L69.7,9.8 A1.8,1.8 0 0,1 71.5,8 Z" />
+</vector>

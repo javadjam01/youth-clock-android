@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#F7F7F4</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_widget">#FFFFFF</color>
+    <color name="border_subtle">#E4E3DC</color>
+    <color name="text_primary">#141412</color>
+    <color name="text_secondary">#66655F</color>
+    <color name="accent">#C4552D</color>
+    <color name="accent_on">#FFFFFF</color>
+    <color name="clock_amber">#B87314</color>
+    <color name="clock_coral">#C4504B</color>
+    <color name="progress_track">#E8E6DF</color>
+    <color name="launcher_bg">#161614</color>
+    <color name="launcher_fg">#F5EFE6</color>
+</resources>

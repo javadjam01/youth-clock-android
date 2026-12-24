@@ -1,0 +1,7 @@
+Initial release:
+- Custom birth date, youth start age, and youth end age
+- Live inline countdown with battery-style percentage capsule
+- Toggle between years + days and total weeks + days
+- End-of-day amber (22:00) and coral (23:30) tinting for HH:MM:SS
+- Resizable ticking home-screen widget with zero background services
+- Light/dark theme and Android 12+ Material You colors

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Youth Clock</string>
+    <string name="widget_description">Shows remaining youth and a battery-style percentage, refreshed daily at midnight.</string>
+
+    <string name="eyebrow_in_youth">YOUTH REMAINING</string>
+    <string name="eyebrow_before_youth">YOUTH STARTS IN</string>
+    <string name="eyebrow_after_youth">YOUTH COMPLETE</string>
+
+    <string name="widget_unconfigured_title">Set your dates</string>
+    <string name="widget_preview_value">398w 3d</string>
+    <string name="widget_battery_desc">Youth remaining battery gauge</string>
+
+    <string name="setup_title">Define your youth</string>
+    <string name="setup_subtitle">Set your birth date and the ages when youth begins and ends for you.</string>
+    <string name="label_birth_date">Date of birth</string>
+    <string name="label_pick_date">Choose date</string>
+    <string name="label_start_age">Starts at age</string>
+    <string name="label_end_age">Ends at age</string>
+    <string name="action_save">Save &amp; start clock</string>
+    <string name="action_edit">Edit dates</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_pin_widget">Add home-screen widget</string>
+    <string name="label_show_weeks">Show total weeks</string>
+
+    <string name="error_no_birth_date">Please choose your date of birth.</string>
+    <string name="error_invalid_age_range">End age must be greater than start age.</string>
+    <string name="hint_widget_pinned">Widget pinned or add it from your home screen.</string>
+</resources>

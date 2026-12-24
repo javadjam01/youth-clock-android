@@ -1,0 +1,14 @@
+Youth Clock is a minimal, ultra-lightweight countdown app and home-screen widget showing how much time remains in your youth.
+
+Features:
+- Define your own youth: pick your date of birth, the age youth starts, and the age youth ends.
+- Battery-style percentage capsule with crisp split-color digits that stay readable at every level.
+- Prominent ticking HH:MM:SS clock beside calmer years/days (or toggle to total weeks + days).
+- Subtle end-of-day tinting on only the HH:MM:SS clock: soft warm amber in the last 2 hours (22:00-23:30) and soft coral in the last 30 minutes (23:30-00:00), with a matching thin battery border tint.
+- Live ticking, resizable home-screen widget using Android's native Chronometer (4x1 single-row or stacked 2-row when stretched taller, with safe minimum resize bounds).
+- Automatic light/dark theme and Material You dynamic colors on Android 12+.
+
+Designed to be as light as possible:
+- Pure Kotlin and Android platform APIs (no third-party runtime libraries, no native binaries, ~36 KB release APK).
+- Completely offline: zero INTERNET permission, no tracking, no ads. Only RECEIVE_BOOT_COMPLETED is used to reschedule the daily widget refresh after reboot.
+- No foreground service or wake locks. The app uses 0 MB RAM when closed, and the widget ticks inside your launcher with at most 3 inexact RTC transitions per day.
